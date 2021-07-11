@@ -38,3 +38,12 @@
 - [Land Lines](https://lines.chromeexperiments.com/) / Zach Lieberman, 2016
 - [I Miss the Office](https://imisstheoffice.eu/) / Kids Creative Agency
 - [Zoom Escaper](https://lav.io/projects/zoom-escaper/) / Sam Lavigne, 2021
+
+### Portraiture
+- [Garbage Selfie](https://www.jennyodell.com/garbage.html) / Jenny Odell, 2014
+- [Data Selfie](https://dataselfie.it/#/about) / Hang Do Thi Duc and Regina Flores, 2017
+- [Stranger Visions](https://deweyhagborg.com/projects/stranger-visions) / Heather Dewey-Hagborg, 2012
+- [Weird Faces](https://www.mokafolio.de/works/Weird-Faces) / Matthias Dörfelt, 2012-2013 
+- [parametric expression](https://mikepelletier.net/Parametric-Expression) / Mike Pelletier, 2013
+- [Más Que la Cara](https://zachlieberman.medium.com/m%C3%A1s-que-la-cara-overview-48331a0202c0) / Zach Lieberman, 2016 
+- [Aspire Mirror](https://medium.com/mit-media-lab/incoding-in-the-beginning-4e2a5c51a45d) / Joy Buolamwini, 2015
