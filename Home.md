@@ -16,7 +16,7 @@
 - Processing Foundation Discourse: [A forum for asking / answering Processing and p5.js questions](https://discourse.processing.org/)
 
 ### JavaScript
-- [JavaScript 30](https://javascript30.com/) – free Wes Bos course. Build 30 things in 30 days with 30 tutorials (no libraries or frameworks, just javascript).
+- [JavaScript 30](https://javascript30.com/) – free Wes Bos course. Build 30 things in 30 days with 30 tutorials (no libraries, just plain JS).
 - [Mozilla Developer Network (MDN) tutorials](https://developer.mozilla.org/en-US/docs/Web/JavaScript#tutorials) – MDN is effectively the defacto documentation for any web technologies (JavaScript, CSS, HTML, etc.) Their tutorials and educational content are brilliant.
 - [You Don't Know JS](https://github.com/getify/You-Dont-Know-JS) – a book series that covers the most important pieces of JavaScript. Also available for purchase as physical books.
 
