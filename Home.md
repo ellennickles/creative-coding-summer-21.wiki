@@ -32,6 +32,8 @@
 - [discrete figures](https://research.rhizomatiks.com/s/works/discrete_figures/en/) / EVENTPLAY, Rhizomatiks, Kyle McDonald, 2018
 - [24h HOST](https://lauren-mccarthy.com/24h-HOST) / Lauren Lee McCarthy
 - [DeepTalking](http://xxx.tiri.xxx/work/deeptalking/) / Tiri Kananuruk, 2018
+- [Apparition](https://www.youtube.com/watch?v=lhWYyayhVv4) / Klaus Obermaier with Ars Electronica Futurelab 2004
+- [Median](http://hiroakiumeda.com/project.html#median) / Hiroaki Umeda 2018
 
 ### Text / Chatbot
 - [Sandy Speaks](https://americanartist.us/works/sandy-speaks) / American Artist, 2016-2017
@@ -53,3 +55,12 @@
 - [parametric expression](https://mikepelletier.net/Parametric-Expression) / Mike Pelletier, 2013
 - [Más Que la Cara](https://zachlieberman.medium.com/m%C3%A1s-que-la-cara-overview-48331a0202c0) / Zach Lieberman, 2016 
 - [Aspire Mirror](https://medium.com/mit-media-lab/incoding-in-the-beginning-4e2a5c51a45d) / Joy Buolamwini, 2015
+
+### Time
+- [Banded Clock](http://www.flong.com/archive/projects/clock/index.html) / Golan Levin 1999
+
+### Generative
+- [Daily Art](https://sasj.nl/portfolio/daily/) / Saskia Freeke 2015
+- [Quarantena generativa](https://www.annacarreras.com/quarantena-generativa/) / Anna Carreras 2021
+- [Selected Works - Generative Digital](https://tylerxhobbs.com/selected-works/generative-digital/1) / Tyler Hobbs 2014-
+- [Shimmer](https://feralfile.com/artworks/shimmer-2nu?fromExhibition=social-codes-pcl) / Dave Whyte, 2021
