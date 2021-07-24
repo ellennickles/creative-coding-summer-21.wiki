@@ -27,6 +27,8 @@
 - [Dirtscraper](http://www.peterburr.org/dirtscraper.php) / peter burr, 2018
 - [test pattern](https://www.ryojiikeda.com/project/testpattern/) / Ryoji Ikeda, 2008 - 2019
 - [The Sweet Screen](https://studiomoniker.com/projects/the-sweet-screen) / Studio Moniker, 2020
+- [Delicate Boundaries](http://csugrue.com/delicateboundaries/) / Christine Sugrue 2006
+- [Keyflies](https://vimeo.com/151334392) / Miles Hiroo Peyton 2013
 
 ### Performance
 - [discrete figures](https://research.rhizomatiks.com/s/works/discrete_figures/en/) / EVENTPLAY, Rhizomatiks, Kyle McDonald, 2018
@@ -64,3 +66,19 @@
 - [Quarantena generativa](https://www.annacarreras.com/quarantena-generativa/) / Anna Carreras 2021
 - [Selected Works - Generative Digital](https://tylerxhobbs.com/selected-works/generative-digital/1) / Tyler Hobbs 2014-
 - [Shimmer](https://feralfile.com/artworks/shimmer-2nu?fromExhibition=social-codes-pcl) / Dave Whyte, 2021
+- [Arrels](https://feralfile.com/artworks/arrels-y0v?fromExhibition=social-codes-pcl) / Anna Carreras 2021
+- [uneasy dream](https://feralfile.com/artworks/uneasy-dream-asj?fromExhibition=social-codes-pcl) / [Manolo Gamboa Naon](http://manoloide.com/) 2021
+
+### Simulation
+- [Flocking](https://www.youtube.com/watch?v=mhjuuHl6qHM) / The Coding Train 2018
+- [BoxCar2D](https://www.youtube.com/watch?v=8z2eiV4Js24) (Evolving creatures)
+
+### Sound
+- [Sound Affects](https://vimeo.com/33884207) / Jack Kalish 2021
+- [Sigid Play](https://itp.nyu.edu/lowres/thesisarchive2021/?christina-lan) / Christina Lan 2021
+- [Jazz.computer](http://jazz.computer/) / Yotam Mann and Sarah Rothberg 
+- [Symphonies of the Planets](https://www.parkjoohyun.com/symphonies-of-the-planets) / Joohyun Park 2020
+- [Sidewalk Orchestra](https://www.youtube.com/watch?v=Sz0IXDZDiWc) / Christobal Valenzuela 2018
+- [Patatap](https://patatap.com/) & [Typatone](https://www.typatone.com/) / Jono Brandel and Lullatone 2021
+- [Plink](http://dinahmoelabs.com/_plink/) / DinahMoe
+
