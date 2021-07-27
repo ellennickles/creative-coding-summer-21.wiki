@@ -82,4 +82,5 @@
 - [Sidewalk Orchestra](https://www.youtube.com/watch?v=Sz0IXDZDiWc) / Christobal Valenzuela 2018
 - [Patatap](https://patatap.com/) & [Typatone](https://www.typatone.com/) / Jono Brandel and Lullatone 2021
 - [Plink](http://dinahmoelabs.com/_plink/) / DinahMoe
+- [Pareidola](https://www.uberviz.io/viz/pareidolia/) / ÜBERVIZ
 
