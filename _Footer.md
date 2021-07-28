@@ -1,1 +1,0 @@
-[The Virtual Production of The Mandalorian, Season One](https://www.youtube.com/watch?v=gUnxzVOs3rk)/ ILMVFX
