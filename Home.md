@@ -40,6 +40,7 @@
 - [DeepTalking](http://xxx.tiri.xxx/work/deeptalking/) / Tiri Kananuruk, 2018
 - [Apparition](https://www.youtube.com/watch?v=lhWYyayhVv4) / Klaus Obermaier with Ars Electronica Futurelab 2004
 - [Median](http://hiroakiumeda.com/project.html#median) / Hiroaki Umeda 2018
+- [CHRYSALIS](https://www.youtube.com/watch?v=o9EYtQ4SxAw) / Kekko Fornarelli, Leandro Summo 
 
 ### Text / Chatbot
 - [Sandy Speaks](https://americanartist.us/works/sandy-speaks) / American Artist, 2016-2017
