@@ -23,6 +23,7 @@
 
 ## Inspiration
 ### Projection / Installation
+- [Instant](http://www.wonderlabsstudio.com/channels/216.html) / Wonderlabs, 2018
 - [Levitation - Flattening Red and Blue & Blurred Violet](https://www.teamlab.art/w/levitation/) / teamLab, 2021
 - [Dirtscraper](http://www.peterburr.org/dirtscraper.php) / peter burr, 2018
 - [test pattern](https://www.ryojiikeda.com/project/testpattern/) / Ryoji Ikeda, 2008 - 2019
@@ -33,7 +34,6 @@
 - [Cipriani 25 Broadway](https://momentfactory.com/work/all/all/cipriani-25-broadway) / Moment Factory, 2018-2019
 
 ### Performance
-- [Instant](http://www.wonderlabsstudio.com/channels/216.html) / Wonderlabs, 2018
 - [discrete figures](https://research.rhizomatiks.com/s/works/discrete_figures/en/) / EVENTPLAY, Rhizomatiks, Kyle McDonald, 2018
 - [24h HOST](https://lauren-mccarthy.com/24h-HOST) / Lauren Lee McCarthy
 - [DeepTalking](http://xxx.tiri.xxx/work/deeptalking/) / Tiri Kananuruk, 2018
