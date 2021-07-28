@@ -76,6 +76,7 @@
 ### Simulation
 - [Flocking](https://www.youtube.com/watch?v=mhjuuHl6qHM) / The Coding Train 2018
 - [BoxCar2D](https://www.youtube.com/watch?v=8z2eiV4Js24) (Evolving creatures)
+- [The Virtual Production of The Mandalorian](https://www.youtube.com/watch?v=gUnxzVOs3rk) / ILMVFX
 
 ### Sound
 - [Sound Affects](https://vimeo.com/33884207) / Jack Kalish 2021
