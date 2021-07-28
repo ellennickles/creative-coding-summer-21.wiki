@@ -33,6 +33,7 @@
 - [Cipriani 25 Broadway](https://momentfactory.com/work/all/all/cipriani-25-broadway) / Moment Factory, 2018-2019
 
 ### Performance
+- [Instant](http://www.wonderlabsstudio.com/channels/216.html) / Wonderlabs, 2018
 - [discrete figures](https://research.rhizomatiks.com/s/works/discrete_figures/en/) / EVENTPLAY, Rhizomatiks, Kyle McDonald, 2018
 - [24h HOST](https://lauren-mccarthy.com/24h-HOST) / Lauren Lee McCarthy
 - [DeepTalking](http://xxx.tiri.xxx/work/deeptalking/) / Tiri Kananuruk, 2018
