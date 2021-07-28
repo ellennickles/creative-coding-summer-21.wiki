@@ -36,7 +36,9 @@
 - [KAWS: HOLIDAY SPACE](https://acuteart.com/artist/kaws/) / KAWS x Acute Art, 2020
 - [Augmented Games](https://momentfactory.com/work/shows/experiential-marketing/augmented-games) / Moment Factory, 2020
 - [Dyebirth](https://nor.tokyo/dyebirth) / Nor Lab, 2017
-- [Diffusion Choir] (https://www.hypersonic.cc/art#/diffusion-choir/) / Hypersonic, 2016
+- [Diffusion Choir](https://www.hypersonic.cc/art#/diffusion-choir/) / Hypersonic, 2016
+
+
 ### Performance
 - [discrete figures](https://research.rhizomatiks.com/s/works/discrete_figures/en/) / EVENTPLAY, Rhizomatiks, Kyle McDonald, 2018
 - [24h HOST](https://lauren-mccarthy.com/24h-HOST) / Lauren Lee McCarthy
