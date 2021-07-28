@@ -34,6 +34,7 @@
 - [Cipriani 25 Broadway](https://momentfactory.com/work/all/all/cipriani-25-broadway) / Moment Factory, 2018-2019
 - [NTFs](https://eventstructure.com/NTFs_aaajiao) / aaajiao, 2020-2021
 - [KAWS: HOLIDAY SPACE](https://acuteart.com/artist/kaws/) / KAWS x Acute Art, 2020
+- [Augmented Games] (https://momentfactory.com/work/shows/experiential-marketing/augmented-games) / Moment Factory, 2020
 
 ### Performance
 - [discrete figures](https://research.rhizomatiks.com/s/works/discrete_figures/en/) / EVENTPLAY, Rhizomatiks, Kyle McDonald, 2018
