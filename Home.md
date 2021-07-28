@@ -50,6 +50,7 @@
 - [Land Lines](https://lines.chromeexperiments.com/) / Zach Lieberman, 2016
 - [I Miss the Office](https://imisstheoffice.eu/) / Kids Creative Agency
 - [Zoom Escaper](https://lav.io/projects/zoom-escaper/) / Sam Lavigne, 2021
+- [Zoom Annotations](https://www.youtube.com/watch?v=9z9mbiOZqSs) / The Coding Train, 2020
 
 ### Portraiture
 - [Garbage Selfie](https://www.jennyodell.com/garbage.html) / Jenny Odell, 2014
