@@ -23,7 +23,6 @@
 
 ## Inspiration
 ### Projection / Installation
-- [Instant](http://www.wonderlabsstudio.com/channels/216.html) / Wonderlabs, 2018
 - [Levitation - Flattening Red and Blue & Blurred Violet](https://www.teamlab.art/w/levitation/) / teamLab, 2021
 - [Dirtscraper](http://www.peterburr.org/dirtscraper.php) / peter burr, 2018
 - [test pattern](https://www.ryojiikeda.com/project/testpattern/) / Ryoji Ikeda, 2008 - 2019
@@ -37,6 +36,7 @@
 - [Augmented Games](https://momentfactory.com/work/shows/experiential-marketing/augmented-games) / Moment Factory, 2020
 - [Dyebirth](https://nor.tokyo/dyebirth) / Nor Lab, 2017
 - [Diffusion Choir](https://www.hypersonic.cc/art#/diffusion-choir/) / Hypersonic, 2016
+- [Instant](http://www.wonderlabsstudio.com/channels/216.html) / Wonderlabs, 2018
 
 
 ### Performance
